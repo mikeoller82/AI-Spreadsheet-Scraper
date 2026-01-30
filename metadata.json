@@ -1,0 +1,7 @@
+{
+  "name": "Emergent Clone",
+  "description": "A powerful AI-integrated spreadsheet application for batched data processing and content generation using Gemini 2.5.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
